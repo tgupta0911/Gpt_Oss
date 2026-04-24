@@ -1,11 +1,3 @@
-"""
-Dataset Analysis Script for finetune_final.jsonl
-Browser Automation Agent — GRPO Fine-tuning Pipeline
-=====================================================
-Run: python dataset_analysis.py
-Output: Prints full analysis + saves dataset_analysis_report.json
-"""
-
 import json
 import re
 import sys
