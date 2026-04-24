@@ -1,0 +1,129 @@
+{
+  "load_integrity": {
+    "total_rows": 952,
+    "load_errors": 0
+  },
+  "structure": {
+    "has_3_messages": 952,
+    "missing_system": 0,
+    "missing_user": 0,
+    "missing_assistant": 0,
+    "malformed_rows": []
+  },
+  "action_types": {
+    "distribution": {
+      "click_element_by_index": 414,
+      "input_text": 75,
+      "select_dropdown_option": 62,
+      "full_page_scroll_down": 100,
+      "hover_direct": 40,
+      "quarter_page_scroll_down": 181,
+      "switch_tab": 65,
+      "wait": 15
+    },
+    "total_actions": 952,
+    "multi_action_rows": 0,
+    "all_null_rows": 0,
+    "parse_error_rows": 0,
+    "schema_violations": 0,
+    "minority_actions": [
+      "hover_direct",
+      "wait"
+    ]
+  },
+  "token_lengths": {
+    "prompt": {
+      "min": 366,
+      "mean": 1031,
+      "p50": 1016,
+      "p90": 1386,
+      "p99": 1754,
+      "max": 1967
+    },
+    "completion": {
+      "min": 138,
+      "mean": 151,
+      "p50": 142,
+      "p90": 148,
+      "p99": 292,
+      "max": 1005
+    },
+    "html": {
+      "min": 207,
+      "mean": 851,
+      "p50": 823,
+      "p90": 1200,
+      "p99": 1489,
+      "max": 1718
+    },
+    "task": {
+      "min": 2,
+      "mean": 9,
+      "p50": 9,
+      "p90": 15,
+      "p99": 19,
+      "max": 34
+    },
+    "total": {
+      "min": 508,
+      "mean": 1183,
+      "p50": 1168,
+      "p90": 1600,
+      "p99": 1892,
+      "max": 2106
+    },
+    "recommended_max_seq_length": 2048,
+    "pct_rows_over_limit": 0.0
+  },
+  "index_dist": {
+    "total_index_actions": 591,
+    "unique_indices": 49,
+    "min": 0,
+    "max": 65,
+    "p90": 59,
+    "high_index_pct": 15.23
+  },
+  "input_payloads": {
+    "count": 75,
+    "min_len": 5,
+    "max_len": 23
+  },
+  "task_verbs": {
+    "distribution": {
+      "click": 628,
+      "extract": 7,
+      "input": 118,
+      "other": 63,
+      "navigate": 26,
+      "scroll": 89,
+      "close": 7,
+      "wait": 4,
+      "switch": 10
+    },
+    "unmapped_count": 63,
+    "unmapped_examples": [
+      "Interact with the Date of Birth field.",
+      "Provide the user's full name",
+      "Interact with the Occupation dropdown.",
+      "Move cursor to Term Insurance in the top navigation menu",
+      "Hover over Term Insurance in the top navigation menu",
+      "Move the cursor to Term Insurance in the top navigation menu and pause",
+      "Mouse over Term Insurance in the top navigation menu",
+      "Hover the cursor over Term Insurance in the top nav menu",
+      "Interact with the Gender dropdown",
+      "Provide your contact number"
+    ]
+  },
+  "schema_audit": {
+    "rows_all_keys": 952,
+    "rows_missing_keys": 0,
+    "rows_extra_keys": 0,
+    "missing_key_details": []
+  },
+  "recommendations": {
+    "recommended_config": {
+      "max_seq_length": 2048,
+      "max_steps": 500
+    }
+  }
+}
